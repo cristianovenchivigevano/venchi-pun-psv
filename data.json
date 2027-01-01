@@ -1,16 +1,16 @@
 {
-  "updated": "31/12/2026",
+  "updated": "01/01/2027",
   "pun": {
     "oggi": 0.16821,
     "mensile": 0.24885,
-    "deltaAbs": 0.018,
-    "deltaPct": 7.8
+    "deltaAbs": 0.0,
+    "deltaPct": 0.0
   },
   "psv": {
-    "oggi": 0.65923,
-    "mensile": 0.952,
-    "deltaAbs": 0.019,
-    "deltaPct": 2.0
+    "oggi": 0.725,
+    "mensile": 0.798,
+    "deltaAbs": -0.154,
+    "deltaPct": -16.2
   },
   "months": [
     {
@@ -67,6 +67,11 @@
       "m": "Nov",
       "pun": 0.249,
       "psv": 0.952
+    },
+    {
+      "m": "Dic",
+      "pun": 0.249,
+      "psv": 0.798
     }
   ]
 }
